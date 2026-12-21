@@ -1,11 +1,11 @@
 ---
 name: financial-reporting-infra
-description: הכנת תשתית לדוחות רבעוניים ושנתיים.
+description: Prepare the infrastructure for quarterly and annual reports.
 ---
 # Financial Reporting Infra
 
-1. הגדר KPI: MRR/ARR, צמיחה, churn, CAC, LTV, burn, runway, margin.
-2. מקורות נתונים: DB, תשלומים, שיווק; שאילתות/views ב-PostgreSQL לכל מדד.
-3. תבניות: דוח רבעוני ושנתי (`docs/business/reports/`), כולל השוואה לתחזית.
-4. אוטומציה: job מתוזמן שמפיק נתונים; דשבורד.
-5. סימון: אין תחליף לרואה חשבון. דוחות סטטוטוריים נבדקים מקצועית.
+1. Define KPIs: MRR/ARR, growth, churn, CAC, LTV, burn, runway, margin.
+2. Data sources: DB, payments, marketing; PostgreSQL queries/views for each metric.
+3. Templates: quarterly and annual report (`docs/business/reports/`), including comparison with the forecast.
+4. Automation: a scheduled job that produces the data; a dashboard.
+5. Note: this is no substitute for an accountant. Statutory reports are reviewed professionally.

@@ -1,13 +1,13 @@
 ---
 name: paid-marketing-appendix
-description: יצירת קובץ נספח שיווק ממומן לפרויקט - ידע, יכולת וביצוע.
+description: Create a paid-marketing appendix file for a project - knowledge, capability and execution.
 ---
 # Paid Marketing Appendix
 
-צור `docs/marketing/paid-marketing-appendix.md` לפי `14-paid-marketing.md`:
-1. סיכום מוצר/קהל/הצעת ערך, מתחרים (מחקר אמיתי עם מקורות).
-2. ערוצים מומלצים, מבנה חשבון, מילות מפתח, קהלים.
-3. תוכנית קמפיינים: מטרה, תקציב מוצע, קריאייטיבים, דף נחיתה, KPI (CPA/ROAS/CAC/LTV).
-4. מעקב: פיקסלים, Conversions API, UTM, שיוך לידים.
-5. מה מבוצע אוטומטית ומה דורש אישור אדם. אין הוצאת כסף ללא אישור.
-6. יומן פעולות לביצוע בפועל, תאריכים ותוצאות.
+Create `docs/marketing/paid-marketing-appendix.md` following `14-paid-marketing.md`:
+1. Summary of product/audience/value proposition, competitors (real research with sources).
+2. Recommended channels, account structure, keywords, audiences.
+3. Campaign plan: goal, suggested budget, creatives, landing page, KPIs (CPA/ROAS/CAC/LTV).
+4. Tracking: pixels, Conversions API, UTMs, lead attribution.
+5. What runs automatically and what needs human approval. No spending money without approval.
+6. A log of actions actually taken, with dates and results.

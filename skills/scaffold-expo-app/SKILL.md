@@ -1,14 +1,14 @@
 ---
 name: scaffold-expo-app
-description: יצירת שלד אפליקציית Expo עם EAS Build ל-Android ו-iOS ושרת Node/Python.
+description: Create an Expo app skeleton with EAS Build for Android and iOS and a Node/Python server.
 ---
 # Scaffold Expo App
 
-1. `dependency-vulnerability-scan` ל-Expo SDK ותלויות.
-2. `create-expo-app` (TS strict, Expo Router), ESLint, Jest/RNTL, Maestro.
-3. `eas.json` עם development / staging(preview) / production; channels ל-EAS Update; `appVersionSource: remote`.
-4. הגדרת bundle id / package name, אייקונים, splash, הרשאות מינימליות, SecureStore, Sentry, i18n/RTL.
-5. שרת: Node (Fastify/NestJS) או Python (FastAPI) לפי ADR; OpenAPI; auth; `/healthz`.
-6. CI: בנייה ב-EAS מ-GitHub Actions - preview מ-staging, production רק מ-main.
-7. רשימת חנויות: מדיניות פרטיות, Data Safety/App Privacy, מחיקת חשבון באפליקציה.
-8. עיצוב: `design-from-stitch` אחרי שהשלד מוכן.
+1. `dependency-vulnerability-scan` for the Expo SDK and dependencies.
+2. `create-expo-app` (strict TS, Expo Router), ESLint, Jest/RNTL, Maestro.
+3. `eas.json` with development / staging(preview) / production; channels for EAS Update; `appVersionSource: remote`.
+4. Set the bundle id / package name, icons, splash, minimal permissions, SecureStore, Sentry, i18n/RTL.
+5. Server: Node (Fastify/NestJS) or Python (FastAPI) per the ADR; OpenAPI; auth; `/healthz`.
+6. CI: EAS builds from GitHub Actions - preview from staging, production only from main.
+7. Store listing: privacy policy, Data Safety/App Privacy, in-app account deletion.
+8. Design: `design-from-stitch` once the skeleton is ready.
