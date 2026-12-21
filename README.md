@@ -4,32 +4,32 @@ Claude skills, one folder each under `skills/`. Each folder has a `SKILL.md` and
 
 | Skill | What it does |
 |---|---|
-| [ai-chatbot-security-compliance](skills/ai-chatbot-security-compliance/SKILL.md) | Secure LLM chatbots/AI agents using OWASP Top 10 for LLM Apps 2025, NIST AI 600-1 and EU AI Act Art. 50, while staying inside Israeli legal duties. Use for any … |
-| [ai-support-agent-setup](skills/ai-support-agent-setup/SKILL.md) | הקמת סוכן AI שירות לקוחות עם שירות שרת שניתן להרחבה לסוכנים נוספים, על Claude או OpenAI. |
-| [business-model-forecast](skills/business-model-forecast/SKILL.md) | בניית מודל עסקי נוכחי ותחזית עתידית. |
-| [company-brain](skills/company-brain/SKILL.md) | Sets up and runs a 'company' in any project: an org tree of Claude sessions, CEO (Opus) over department managers (Opus) over workers (Sonnet, or Haiku by task c… |
-| [dependency-vulnerability-scan](skills/dependency-vulnerability-scan/SKILL.md) | סריקת פגיעויות לפני בחירת גרסה של framework, חבילה, runtime או image. |
-| [design-from-stitch](skills/design-from-stitch/SKILL.md) | בחירת עיצוב מאתר קיים, יצירתו ב-Stitch דרך MCP ויישומו בפרויקט אחרי שהשלד מוכן. |
-| [financial-reporting-infra](skills/financial-reporting-infra/SKILL.md) | הכנת תשתית לדוחות רבעוניים ושנתיים. |
-| [incident-response](skills/incident-response/SKILL.md) | תגובה לתקלה או פרצה ב-production - rollback, תקשורת, postmortem. |
-| [investor-deck](skills/investor-deck/SKILL.md) | הכנת מצגת משקיעים בסיום פרויקט. |
-| [israeli-digital-product-compliance](skills/israeli-digital-product-compliance/SKILL.md) | Embed Israeli legal-compliance standards (terms of use, privacy/Amendment 13, cancellations & subscriptions, spam law 30A) into any digital product. Use when bu… |
-| [israeli-legal-policies](skills/israeli-legal-policies/SKILL.md) | Draft and integrate Israeli-law-compliant Terms of Use, Privacy Policy, and Cancellation & Return Policy into a digital product (website, app, SaaS, e-commerce … |
-| [landing-page-build](skills/landing-page-build/SKILL.md) | בניית דף נחיתה ממיר עם מיתוג, שיווק, SEO ומדידה. |
-| [light-motion-redesign](skills/light-motion-redesign/SKILL.md) | Replace a website's existing design with the \"Light Motion\" template - bright canvas, lavender band rows, one indigo accent, small coloured tags over huge bol… |
-| [mvp-poc](skills/mvp-poc/SKILL.md) | בניית MVP ראשון ובדיקת POC דרך האינטרנט. |
-| [package-vetting](skills/package-vetting/SKILL.md) | Vet a package, library, CLI tool, MCP server, browser extension, GitHub repo, Docker image or skill BEFORE it gets installed, to catch malware, typosquatting, h… |
-| [paid-marketing-appendix](skills/paid-marketing-appendix/SKILL.md) | יצירת קובץ נספח שיווק ממומן לפרויקט - ידע, יכולת וביצוע. |
-| [project-kickoff](skills/project-kickoff/SKILL.md) | פתיחת פרויקט חדש מאפס - ריפו, ענפים, CI, Railway, מסמכים. להפעלה בתחילת כל פרויקט. |
-| [release-promotion](skills/release-promotion/SKILL.md) | קידום גרסה בסדר develop -> staging -> main עם בדיקות, tag ו-rollback. |
-| [run-full-test-suite](skills/run-full-test-suite/SKILL.md) | הרצת בדיקות מלאות (e2e, ביצועים, אבטחה, נגישות ועוד) לפני קידום מ-develop הלאה. |
-| [scaffold-expo-app](skills/scaffold-expo-app/SKILL.md) | יצירת שלד אפליקציית Expo עם EAS Build ל-Android ו-iOS ושרת Node/Python. |
-| [scaffold-nextjs-project](skills/scaffold-nextjs-project/SKILL.md) | יצירת שלד Next.js + PostgreSQL לאתר ומערכת ניהול באותו פרויקט עם הפרדת תיקיות. |
-| [seo-article-factory](skills/seo-article-factory/SKILL.md) | תכנון ויצירת מאגר מאמרי SEO (יעד 1000+) עם מילות מפתח רלוונטיות, באיכות שגוגל לא מענישה. |
-| [setup-github-railway-pipeline](skills/setup-github-railway-pipeline/SKILL.md) | הקמת pipeline ב-GitHub Actions ופריסה אוטומטית ל-Railway לפי ענפים develop/staging/main. |
-| [show-sessions](skills/show-sessions/SKILL.md) | מתקין במחשב Windows תיקייה עם כפתור "הצג שיחות" (קובץ הפעלה, קובץ ביטול, מדריך וסקריפט), שמציג באפליקציית Claude את רשימת השיחות מחשבון קודם אחרי מעבר חשבון. לה… |
-| [site-compliance-audit](skills/site-compliance-audit/SKILL.md) | בדיקת עמידה בחוק וברגולציה של אתר, ישראלי או זר: פרטיות, עוגיות, נגישות, צרכנות, דיוור, תקנון ו-AI. להפעיל ב\"האם האתר חוקי\", compliance audit, בדיקת GDPR, לפנ… |
-| [soft-purple-fintech-ui](skills/soft-purple-fintech-ui/SKILL.md) | Design system skill for building mobile and web UI in one fixed "soft purple fintech" style (violet hero header, white rounded cards, lavender-tinted surfaces, … |
-| [video-design-scan](skills/video-design-scan/SKILL.md) | Scan a video frame by frame and turn it into a measured design and motion spec - palette sampled from pixels, typography, components, scroll behaviour, entrance… |
-| [wcag22-accessibility](skills/wcag22-accessibility/SKILL.md) | Make any website or app meet WCAG 2.2 at level AAA, the highest level and well above the AA that Israeli standard IS 5568 / ת"י 5568 requires. It writes accessi… |
-| [whatsapp-meta-integration](skills/whatsapp-meta-integration/SKILL.md) | חיבור סוכן WhatsApp רשמי דרך Meta Cloud API - שירות, לידים, חימום, שיוך. |
+| [ai-chatbot-security-compliance](skills/ai-chatbot-security-compliance/SKILL.md) | Secure AI chatbots and agents against OWASP LLM Top 10 risks, with NIST and EU AI Act checks, within Israeli legal duties. |
+| [ai-support-agent-setup](skills/ai-support-agent-setup/SKILL.md) | Set up an AI customer-support agent on Claude or OpenAI, with a server that can grow to more agents. |
+| [business-model-forecast](skills/business-model-forecast/SKILL.md) | Build a current business model and a forecast for the future. |
+| [company-brain](skills/company-brain/SKILL.md) | Run a project as a 'company': a CEO session over manager sessions over worker sessions, with planning and approval rules. |
+| [dependency-vulnerability-scan](skills/dependency-vulnerability-scan/SKILL.md) | Check for known vulnerabilities before choosing a version of a framework, package, runtime or image. |
+| [design-from-stitch](skills/design-from-stitch/SKILL.md) | Pick a design from an existing site, recreate it in Stitch through MCP, and apply it to the project once the skeleton is ready. |
+| [financial-reporting-infra](skills/financial-reporting-infra/SKILL.md) | Prepare the groundwork for quarterly and annual financial reports. |
+| [incident-response](skills/incident-response/SKILL.md) | Handle a production outage or breach: rollback, communication and postmortem. |
+| [investor-deck](skills/investor-deck/SKILL.md) | Prepare an investor presentation at the end of a project. |
+| [israeli-digital-product-compliance](skills/israeli-digital-product-compliance/SKILL.md) | Build Israeli legal requirements (terms, privacy Amendment 13, cancellations, spam law 30A) into a digital product. |
+| [israeli-legal-policies](skills/israeli-legal-policies/SKILL.md) | Draft Israeli-law Terms of Use, Privacy Policy and Cancellation Policy, plus the sign-up and consent flows that enforce them. |
+| [landing-page-build](skills/landing-page-build/SKILL.md) | Build a converting landing page with branding, marketing copy, SEO and analytics. |
+| [light-motion-redesign](skills/light-motion-redesign/SKILL.md) | Restyle an existing website in the 'Light Motion' design with measured scroll animations, on any stack, RTL or LTR. |
+| [mvp-poc](skills/mvp-poc/SKILL.md) | Build a first MVP and test a proof of concept online. |
+| [package-vetting](skills/package-vetting/SKILL.md) | Check a package, tool, extension, repo or image for malware, typosquatting or abandonment before installing it. |
+| [paid-marketing-appendix](skills/paid-marketing-appendix/SKILL.md) | Write a paid-marketing appendix for a project: knowledge, capabilities and execution. |
+| [project-kickoff](skills/project-kickoff/SKILL.md) | Start a new project from scratch: repo, branches, CI, Railway and docs. |
+| [release-promotion](skills/release-promotion/SKILL.md) | Promote a release from develop to staging to main, with checks, a tag and a rollback plan. |
+| [run-full-test-suite](skills/run-full-test-suite/SKILL.md) | Run the full test suite (end-to-end, performance, security, accessibility and more) before promoting from develop. |
+| [scaffold-expo-app](skills/scaffold-expo-app/SKILL.md) | Create an Expo app skeleton with EAS Build for Android and iOS, plus a Node or Python server. |
+| [scaffold-nextjs-project](skills/scaffold-nextjs-project/SKILL.md) | Create a Next.js and PostgreSQL skeleton with a website and an admin system in one project. |
+| [seo-article-factory](skills/seo-article-factory/SKILL.md) | Plan and produce a large library of SEO articles (1,000+) with relevant keywords, at a quality Google won't penalize. |
+| [setup-github-railway-pipeline](skills/setup-github-railway-pipeline/SKILL.md) | Set up GitHub Actions with automatic Railway deploys for the develop, staging and main branches. |
+| [show-sessions](skills/show-sessions/SKILL.md) | Install a Windows 'Show sessions' button that brings back the Claude app's chat list from a previous account after switching accounts. |
+| [site-compliance-audit](skills/site-compliance-audit/SKILL.md) | Audit a website, Israeli or foreign, for privacy, cookies, accessibility, consumer, email marketing, terms and AI rules. |
+| [soft-purple-fintech-ui](skills/soft-purple-fintech-ui/SKILL.md) | Design mobile and web screens in one fixed 'soft purple fintech' style, or restyle existing screens to match it. |
+| [video-design-scan](skills/video-design-scan/SKILL.md) | Scan a video frame by frame into a measured design and motion spec: colours, type, components and animations. |
+| [wcag22-accessibility](skills/wcag22-accessibility/SKILL.md) | Make a website or app meet WCAG 2.2 AAA, audit existing projects, and draft an Israeli accessibility statement. |
+| [whatsapp-meta-integration](skills/whatsapp-meta-integration/SKILL.md) | Connect an official WhatsApp agent through the Meta Cloud API for service, leads, warm-up and attribution. |
