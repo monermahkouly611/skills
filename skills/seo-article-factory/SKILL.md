@@ -1,14 +1,14 @@
 ---
 name: seo-article-factory
-description: תכנון ויצירת מאגר מאמרי SEO (יעד 1000+) עם מילות מפתח רלוונטיות, באיכות שגוגל לא מענישה.
+description: Plan and produce a library of SEO articles (target 1000+) with relevant keywords, at a quality Google does not penalize.
 ---
 # SEO Article Factory
 
-**יעד:** לפחות 1000 מאמרים עם מילות מפתח רלוונטיות. **אזהרה:** גוגל מענישה "scaled content abuse". לכן 1000 מאמרים חייבים להיות בעלי ערך ייחודי ובסקירה אנושית, ולא מילוי המוני. פרוס בהדרגה (למשל 20-50 בשבוע) ומדוד.
-1. מחקר מילות מפתח: נושאי ליבה -> אשכולות -> long-tail; כוונת חיפוש לכל מאמר. שמור ב-`content/keywords.csv`.
-2. מפת תוכן: pillar pages + מאמרי תמיכה, קישור פנימי, ללא קניבליזציה.
-3. תבנית מאמר: H1 יחיד, מבוא, מבנה H2/H3, FAQ + JSON-LD, תמונות עם alt, CTA לדף נחיתה, מחבר אמיתי.
-4. יצירה בעזרת AI בלבד כטיוטה; הוספת ידע, דוגמאות ונתונים אמיתיים; בדיקת עובדות; סקירה אנושית; אין plagiarism.
-5. פרסום: sitemap מתעדכן, פינג ל-Search Console, מדידת הופעות/קליקים/דירוג.
-6. תחזוקה: עדכון/איחוד/הסרת מאמרים חלשים.
-קצב ואיכות מנצחים כמות.
+**Target:** at least 1000 articles with relevant keywords. **Warning:** Google penalizes "scaled content abuse". So the 1000 articles must each have unique value and human review, not mass filler. Roll out gradually (for example 20-50 a week) and measure.
+1. Keyword research: core topics -> clusters -> long-tail; search intent for each article. Save in `content/keywords.csv`.
+2. Content map: pillar pages + supporting articles, internal linking, no cannibalization.
+3. Article template: a single H1, intro, H2/H3 structure, FAQ + JSON-LD, images with alt, CTA to a landing page, a real author.
+4. AI is used only for drafts; add real knowledge, examples and data; fact-check; human review; no plagiarism.
+5. Publishing: an updating sitemap, ping Search Console, measure impressions/clicks/ranking.
+6. Maintenance: update/merge/remove weak articles.
+Pace and quality beat quantity.

@@ -1,13 +1,13 @@
 ---
 name: setup-github-railway-pipeline
-description: הקמת pipeline ב-GitHub Actions ופריסה אוטומטית ל-Railway לפי ענפים develop/staging/main.
+description: Set up a GitHub Actions pipeline and automatic deploys to Railway by branch develop/staging/main.
 ---
 # GitHub -> Railway Pipeline
 
-1. ב-Railway: Project עם Environments `development`, `staging`, `production`. חבר כל Environment לריפו ב-GitHub וקשור לענף: develop / staging / main. הפעל "Wait for CI" כך שה-deploy ממתין ל-checks ירוקים.
-2. העתק מ-`templates/github-workflows/`: `ci-light.yml` (PR לפני develop), `ci-full.yml` (PR ל-develop/staging/main), `promote.yml` (פותח PR קידום).
-3. הגדר Secrets ב-GitHub ו-Variables ב-Railway לכל סביבה בנפרד.
-4. Required status checks: lint, typecheck, unit, build, security, ובמלאות גם e2e/perf/a11y. הרץ `templates/branch-protection.sh`.
-5. Pre-deploy: migrations. Post-deploy: smoke tests + rollback במקרה כשל.
-6. אימות: PR בדיקה ל-develop -> ודא deploy ל-Development בלבד; קידום -> staging; קידום -> main.
-7. תעד ב-`docs/runbook.md` איך מבצעים rollback.
+1. In Railway: a Project with Environments `development`, `staging`, `production`. Connect each Environment to the GitHub repo and tie it to a branch: develop / staging / main. Turn on "Wait for CI" so the deploy waits for green checks.
+2. Copy from `templates/github-workflows/`: `ci-light.yml` (PRs before develop), `ci-full.yml` (PRs to develop/staging/main), `promote.yml` (opens a promotion PR).
+3. Set Secrets in GitHub and Variables in Railway for each environment separately.
+4. Required status checks: lint, typecheck, unit, build, security, and for the full run also e2e/perf/a11y. Run `templates/branch-protection.sh`.
+5. Pre-deploy: migrations. Post-deploy: smoke tests + rollback on failure.
+6. Verify: a test PR to develop -> confirm it deploys to Development only; promote -> staging; promote -> main.
+7. Document in `docs/runbook.md` how to do a rollback.

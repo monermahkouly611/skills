@@ -1,6 +1,6 @@
 ---
 name: "ai-chatbot-security-compliance"
-description: "Secure LLM chatbots/AI agents using OWASP Top 10 for LLM Apps 2025, NIST AI 600-1 and EU AI Act Art. 50, while staying inside Israeli legal duties. Use for any chat agent, RAG, tool-calling or support bot; אבטחת סוכני AI, צ'אטבוט, prompt injection."
+description: "Secure LLM chatbots/AI agents using OWASP Top 10 for LLM Apps 2025, NIST AI 600-1 and EU AI Act Art. 50, while staying inside Israeli legal duties. Use for any chat agent, RAG, tool-calling or support bot; AI agent security, chatbots, prompt injection."
 ---
 
 # AI Chatbot Security + Legal Compliance

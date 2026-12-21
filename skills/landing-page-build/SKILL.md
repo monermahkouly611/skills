@@ -1,13 +1,13 @@
 ---
 name: landing-page-build
-description: בניית דף נחיתה ממיר עם מיתוג, שיווק, SEO ומדידה.
+description: Build a converting landing page with branding, marketing, SEO and measurement.
 ---
 # Landing Page Build
 
-1. בריף: מוצר, קהל, הצעת ערך, יעד המרה, ערוץ תנועה (גוגל/רשתות).
-2. מבנה: Hero+CTA, בעיה, פתרון, יתרונות, הוכחה חברתית אמיתית, תהליך, התנגדויות/FAQ, CTA סופי, פוטר עם פרטיות/תקנון.
-3. מיתוג בדף: לוגו, פלטה, טון, מסרים. עיצוב דרך `design-from-stitch`.
-4. SEO: metadata, JSON-LD, sitemap, canonical, מהירות. פיקסלים + אירועי המרה אחרי הסכמה.
-5. טופס: ולידציה, אנטי-ספאם (honeypot/Turnstile), UTM נשמרים, opt-in, שמירה ב-DB, התראה/WhatsApp.
-6. A/B testing, בדיקות מלאות, Lighthouse >= 90.
-7. קישור למאמרי תמיכה (`seo-article-factory`).
+1. Brief: product, audience, value proposition, conversion goal, traffic channel (Google/social).
+2. Structure: Hero+CTA, problem, solution, benefits, real social proof, process, objections/FAQ, final CTA, footer with privacy/terms.
+3. Branding on the page: logo, palette, tone, messages. Design through `design-from-stitch`.
+4. SEO: metadata, JSON-LD, sitemap, canonical, speed. Pixels + conversion events after consent.
+5. Form: validation, anti-spam (honeypot/Turnstile), UTMs kept, opt-in, saved to the DB, notification/WhatsApp.
+6. A/B testing, full tests, Lighthouse >= 90.
+7. Link to supporting articles (`seo-article-factory`).

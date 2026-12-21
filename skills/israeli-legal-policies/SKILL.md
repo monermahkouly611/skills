@@ -1,15 +1,15 @@
 ---
 name: israeli-legal-policies
-description: Draft and integrate Israeli-law-compliant Terms of Use, Privacy Policy, and Cancellation & Return Policy into a digital product (website, app, SaaS, e-commerce store, subscription service), including the UI flows that make them enforceable (clickwrap, consent checkboxes, cancellation link/form, marketing opt-in). Use this skill whenever the user is building, launching, or reviewing a product that serves Israeli users or is run by an Israeli business and mentions terms, תקנון, תנאי שימוש, privacy policy, מדיניות פרטיות, cancellation, returns, refunds, ביטול עסקה, subscriptions, checkout, signup forms, or "legal pages" — even if they don't mention Israeli law explicitly.
+description: Draft and integrate Israeli-law-compliant Terms of Use, Privacy Policy, and Cancellation & Return Policy into a digital product (website, app, SaaS, e-commerce store, subscription service), including the UI flows that make them enforceable (clickwrap, consent checkboxes, cancellation link/form, marketing opt-in). Use this skill whenever the user is building, launching, or reviewing a product that serves Israeli users or is run by an Israeli business and mentions terms, terms of use, privacy policy, cancellation, returns, refunds, cancelling a transaction, subscriptions, checkout, signup forms, or "legal pages" — even if they don't mention Israeli law explicitly.
 ---
 
 # Israeli Legal Policies for Digital Products
 
 This skill turns three legal instruments into product deliverables:
 
-1. **Terms of Use** (תקנון / תנאי שימוש) — governed by the Standard Contracts Law, 1982 and the Consumer Protection Law, 1981.
-2. **Privacy Policy** (מדיניות פרטיות) — governed by the Privacy Protection Law, 1981 as amended by **Amendment 13 (in force since 14 Aug 2025)**, the Data Security Regulations, 2017, and the Spam Law (Communications Law §30A).
-3. **Cancellation & Return Policy** (מדיניות ביטול עסקאות והחזרות) — governed by Consumer Protection Law §§13C–13D, 14C, 14E and the Consumer Protection (Cancellation of Transaction) Regulations, 2010.
+1. **Terms of Use** — governed by the Standard Contracts Law, 1982 and the Consumer Protection Law, 1981.
+2. **Privacy Policy** — governed by the Privacy Protection Law, 1981 as amended by **Amendment 13 (in force since 14 Aug 2025)**, the Data Security Regulations, 2017, and the Spam Law (Communications Law §30A).
+3. **Cancellation & Return Policy** — governed by Consumer Protection Law §§13C–13D, 14C, 14E and the Consumer Protection (Cancellation of Transaction) Regulations, 2010.
 
 A policy that exists only as text is half the job. Israeli courts and regulators look at *how* the user met the policy (clickwrap vs. a buried footer link, a separate marketing checkbox vs. a bundled one, a visible cancellation link vs. a support email). So every run of this skill produces both the documents and the integration.
 
@@ -19,7 +19,7 @@ A policy that exists only as text is half the job. Israeli courts and regulators
 
 Collect these facts — they drive which clauses apply. Infer from the codebase or conversation when possible; ask the user for the rest in one batch.
 
-- Business identity: legal name, company/ID number (ח.פ./ע.מ.), address, email, phone.
+- Business identity: legal name, company or business ID number, address, email, phone.
 - Product type: free service / one-time purchase of physical goods / digital content or downloads / SaaS or subscription / services delivered at a date / marketplace.
 - Payment model: one-off, recurring, fixed-term with auto-renewal, free trial converting to paid.
 - Personal data collected, purposes, recipients (processors, payment provider, analytics, ad networks), whether data leaves Israel, any special-sensitivity data (health, biometric, financial, location, etc.), any AI/automated decision-making.
@@ -51,7 +51,7 @@ Drafting principles:
 ### 3. Build the integration
 
 Follow `references/ui-integration.md`. Minimum set for any product:
-- Footer links to all three documents on every page, plus a **conspicuous "ביטול עסקה" (cancel a transaction) link** on the home page when the product sells to consumers.
+- Footer links to all three documents on every page, plus a **conspicuous "cancel a transaction" link (in Hebrew: "ביטול עסקה")** on the home page when the product sells to consumers.
 - Clickwrap at signup/checkout: an unchecked checkbox + linked documents, button disabled until checked, with the accepted version and timestamp logged server-side.
 - A **separate, unchecked** marketing opt-in checkbox, never bundled with the terms.
 - Privacy notice link right next to every form that collects personal data.

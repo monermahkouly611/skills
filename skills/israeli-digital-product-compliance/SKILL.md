@@ -1,6 +1,6 @@
 ---
 name: "israeli-digital-product-compliance"
-description: "Embed Israeli legal-compliance standards (terms of use, privacy/Amendment 13, cancellations & subscriptions, spam law 30A) into any digital product. Use when building signup, checkout, subscriptions, forms, marketing or data collection for Israeli users; תנאי שימוש, פרטיות, ביטולים, דיוור, תיקון 13."
+description: "Embed Israeli legal-compliance standards (terms of use, privacy/Amendment 13, cancellations & subscriptions, spam law 30A) into any digital product. Use when building signup, checkout, subscriptions, forms, marketing or data collection for Israeli users; terms of use, privacy, cancellations, email marketing, Amendment 13."
 ---
 
 # Israeli Digital Product Compliance

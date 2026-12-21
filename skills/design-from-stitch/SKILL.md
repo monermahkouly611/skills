@@ -1,14 +1,14 @@
 ---
 name: design-from-stitch
-description: בחירת עיצוב מאתר קיים, יצירתו ב-Stitch דרך MCP ויישומו בפרויקט אחרי שהשלד מוכן.
+description: Pick a design from an existing site, create it in Stitch through MCP, and apply it to the project once the skeleton is ready.
 ---
 # Design from Stitch
 
-תנאי: שלד הפרויקט מוכן. ה-MCP של Stitch מוגדר ב-Cursor (ראה `.cursor/mcp.json`).
-1. בקש מהמשתמש 1-3 אתרי השראה. נתח: מבנה, היררכיה, צבע, טיפוגרפיה, מרווחים.
-2. צור את העיצוב ב-Stitch דרך ה-MCP (מסכים/עמודים נדרשים).
-3. משוך את התוצר מה-MCP לפרויקט.
-4. תרגם ל-design tokens + קומפוננטות לשימוש חוזר; לא להדביק קוד גולמי.
-5. התאם ל-RTL, נגישות AA, responsive. אל תעתיק נכסים מוגנים.
-6. הצג למשתמש צילומי מסך לאישור; בדיקות ויזואליות (Playwright screenshots).
-MCP לא זמין = עצור ועדכן.
+Precondition: the project skeleton is ready. The Stitch MCP is set up in Cursor (see `.cursor/mcp.json`).
+1. Ask the user for 1-3 inspiration sites. Analyze: structure, hierarchy, colour, typography, spacing.
+2. Create the design in Stitch through the MCP (the screens/pages needed).
+3. Pull the result from the MCP into the project.
+4. Turn it into design tokens + reusable components; don't paste raw code.
+5. Adapt for RTL, AA accessibility, responsive. Don't copy protected assets.
+6. Show the user screenshots for approval; visual tests (Playwright screenshots).
+MCP not available = stop and report.

@@ -1,6 +1,6 @@
 ---
 name: wcag22-accessibility
-description: Make any website or app meet WCAG 2.2 at level AAA, the highest level and well above the AA that Israeli standard IS 5568 / ת"י 5568 requires. It writes accessible code from the start, runs a pre-launch checklist, audits an existing project with a fix report, and drafts an accessibility statement (הצהרת נגישות) under Israeli regulation 35. Built for React/Next.js websites and React Native/Expo apps, RTL (Hebrew, Arabic) and multilingual products (Hebrew, English, Arabic, Russian, French, Spanish). Use this whenever the user builds or reviews UI, forms, pages, components or screens, prepares a launch, mentions accessibility, a11y, נגישות, WCAG, AAA, ARIA, screen readers, contrast, keyboard navigation, תקן 5568, הצהרת נגישות, רכז נגישות, or worries about accessibility lawsuits, even if they don't say "WCAG".
+description: Make any website or app meet WCAG 2.2 at level AAA, the highest level and well above the AA that Israeli standard IS 5568 requires. It writes accessible code from the start, runs a pre-launch checklist, audits an existing project with a fix report, and drafts an accessibility statement under Israeli regulation 35. Built for React/Next.js websites and React Native/Expo apps, RTL (Hebrew, Arabic) and multilingual products (Hebrew, English, Arabic, Russian, French, Spanish). Use this whenever the user builds or reviews UI, forms, pages, components or screens, prepares a launch, mentions accessibility, a11y, WCAG, AAA, ARIA, screen readers, contrast, keyboard navigation, IS 5568, an accessibility statement, an accessibility coordinator, or worries about accessibility lawsuits, even if they don't say "WCAG".
 ---
 
 # WCAG 2.2 Accessibility - Level AAA
@@ -33,7 +33,7 @@ Work out which of these the user needs. Often it's more than one.
 | **1. Build** | Writing new pages, components, screens, forms | AAA-ready code, plus a short note of the criteria it handles |
 | **2. Checklist** | "Ready to launch?", "what do I need before release" | Pre-launch checklist for this project (A, AA and AAA) |
 | **3. Audit** | "Check my site/app", an existing codebase or URL | Audit report with findings, legal-risk labels and fixes, then an offer to apply the fixes |
-| **4. Statement** | Launch, legal pages, "הצהרת נגישות" | Accessibility statement draft, Hebrew first, then the site's other languages |
+| **4. Statement** | Launch, legal pages, "accessibility statement" | Accessibility statement draft, Hebrew first, then the site's other languages |
 
 ## References - read what applies
 
@@ -109,6 +109,6 @@ Read `references/israel-statement.md`. Draft in Hebrew first, then in each langu
 
 ## Honesty and limits
 
-This skill gives a strong professional baseline. It is not a certification. For legal certainty, have an accessibility expert (יועץ/מורשה נגישות) or a lawyer review the result, especially for large systems or public bodies. Don't call something compliant if it wasn't tested. Write "meets AAA based on code review, pending manual screen-reader test".
+This skill gives a strong professional baseline. It is not a certification. For legal certainty, have an accessibility expert (a certified accessibility consultant) or a lawyer review the result, especially for large systems or public bodies. Don't call something compliant if it wasn't tested. Write "meets AAA based on code review, pending manual screen-reader test".
 
 If the user also has a general legal-compliance skill (privacy, terms, Amendment 13), this skill covers accessibility in depth and the other skill covers the rest.
