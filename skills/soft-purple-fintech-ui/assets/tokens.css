@@ -1,0 +1,33 @@
+/* Soft Purple Fintech UI: single source of truth. Import once, use only var(--...). */
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Heebo:wght@400;500;600;700&display=swap");
+:root{
+  --primary:#7055E8; --primary-strong:#5738CE; --primary-container:#EEE9FF; --on-primary:#FFFFFF;
+  --on-primary-container:#3B239E; --primary-soft:#C9BEFF; --hero-from:#7D3FE2; --hero-to:#5738CE;
+  --secondary:#858397; --secondary-container:#F0EFF6; --on-secondary-container:#242236;
+  --tertiary:#4285E8; --tertiary-container:#E3EDFC;
+  --success:#27AE78; --success-container:#E6F7F0; --error:#E87575; --error-container:#FDECEC; --on-error-container:#93000A;
+  --warning:#F5A524; --warning-container:#FFF3DC;
+  --surface:#F8F7FC; --surface-dim:#EBE9F5; --surface-low:#F3F1FA; --surface-card:#FFFFFF;
+  --surface-high:#EAE6F8; --surface-highest:#DDD8F3; --inverse-surface:#302E43; --inverse-on-surface:#F3EEFF;
+  --text-primary:#242236; --text-secondary:#858397; --text-tertiary:#AFAEC1;
+  --outline:#E6E4F0; --outline-variant:#F0EEF7; --fab:#2B2F5B;
+  --chart-1:#EE3B3B; --chart-2:#E91E63; --chart-3:#9C27B0; --chart-4:#6C63E8; --chart-5:#00A5CF; --chart-6:#1FA971; --chart-7:#F5A524;
+  --r-sm:4px; --r-md:8px; --r-lg:12px; --r-xl:16px; --r-2xl:20px; --r-3xl:24px; --r-full:9999px;
+  --s-xs:4px; --s-sm:8px; --s-md:16px; --s-lg:24px; --s-xl:32px; --s-2xl:48px;
+  --shadow-card:0 4px 20px rgba(36,34,54,0.05); --shadow-float:0 12px 32px rgba(112,85,232,0.25);
+  --font-sans:"Plus Jakarta Sans","Heebo",system-ui,-apple-system,sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,monospace;
+}
+html[dir="rtl"]{--font-sans:"Heebo","Plus Jakarta Sans",system-ui,sans-serif}
+body{margin:0;background:var(--surface);color:var(--text-primary);font-family:var(--font-sans);font-size:14px;line-height:20px}
+.t-display{font-size:32px;line-height:40px;font-weight:700;letter-spacing:-.01em}
+.t-h1{font-size:28px;line-height:36px;font-weight:600;letter-spacing:-.01em}
+.t-h2{font-size:22px;line-height:28px;font-weight:600}
+.t-h3{font-size:18px;line-height:24px;font-weight:600}
+.t-body-lg{font-size:16px;line-height:24px;font-weight:400}
+.t-body{font-size:14px;line-height:20px;font-weight:400}
+.t-body-sm{font-size:12px;line-height:16px;font-weight:400}
+.t-label-lg{font-size:14px;line-height:20px;font-weight:600}
+.t-label{font-size:12px;line-height:16px;font-weight:500}
+.t-label-sm{font-size:11px;line-height:14px;font-weight:500}
+.t-metric{font-family:var(--font-mono);font-size:18px;line-height:24px;font-weight:500;letter-spacing:-.02em}
